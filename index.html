@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metodología — Pensamiento Computacional</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #f5f6fa; padding: 24px 16px 40px; color: #1e2235; }
+  h1 { font-size: 20px; font-weight: 700; color: #1e2235; margin-bottom: 6px; }
+  .intro { font-size: 14px; color: #4a5568; margin-bottom: 24px; line-height: 1.6; }
+  .met-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  @media (max-width: 600px) { .met-grid { grid-template-columns: 1fr; } }
+  .met-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px 20px; border-top: 4px solid; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+  .met-card h3 { font-size: 14px; font-weight: 700; color: #1e2235; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+  .met-card p { font-size: 13px; color: #4a5568; line-height: 1.65; margin-bottom: 10px; }
+  .met-card ul { padding-left: 18px; font-size: 12px; color: #4a5568; line-height: 1.8; margin-bottom: 10px; }
+  .met-card li { margin-bottom: 3px; }
+  .tag { display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 10px; border-radius: 20px; margin-top: 4px; }
+  .presencial { font-size: 11px; color: #718096; margin-top: 10px; padding-top: 10px; border-top: 1px solid #e2e8f0; font-style: italic; line-height: 1.5; }
+  .c1 { border-top-color: #1D9E75; } .t1 { background: #e0f2f1; color: #004d40; }
+  .c2 { border-top-color: #7F77DD; } .t2 { background: #ede7f6; color: #311b92; }
+  .c3 { border-top-color: #D85A30; } .t3 { background: #fbe9e7; color: #bf360c; }
+  .c4 { border-top-color: #378ADD; } .t4 { background: #e3f2fd; color: #0d47a1; }
+  .c5 { border-top-color: #BA7517; } .t5 { background: #fff8e1; color: #6d4c00; }
+  .c6 { border-top-color: #639922; } .t6 { background: #f1f8e9; color: #33691e; }
+  .c7 { border-top-color: #D4537E; } .t7 { background: #fce4ec; color: #880e4f; }
+  .c8 { border-top-color: #888780; } .t8 { background: #f5f5f5; color: #424242; }
+</style>
+</head>
+<body>
+
+<h1>🎯 Metodología del curso</h1>
+<p class="intro">El curso combina ocho enfoques didácticos complementarios. Todos articulan la dimensión presencial de las clases con los recursos y actividades disponibles en la plataforma.</p>
+
+<div class="met-grid">
+
+  <div class="met-card c1">
+    <h3>🧩 Aprendizaje basado en problemas</h3>
+    <p>Los estudiantes parten de una situación-problema real o simulada y construyen conocimiento al resolverla, en lugar de recibir la teoría primero.</p>
+    <ul>
+      <li>El desafío Bebras es el problema; el PC es la herramienta para resolverlo</li>
+      <li>Se trabaja con el "problema antes que la solución"</li>
+      <li>La docente actúa como facilitadora, no como proveedora de respuestas</li>
+    </ul>
+    <span class="tag t1">Unidades 1, 2 y 4</span>
+    <div class="presencial">🏫 En clase: los problemas se resuelven primero individualmente y luego se comparten en plenaria presencial</div>
+  </div>
+
+  <div class="met-card c2">
+    <h3>🚀 Aprendizaje basado en proyectos</h3>
+    <p>Los estudiantes diseñan y construyen un producto real con destinatarios reales: un proyecto en Scratch, una secuencia didáctica, una adaptación de desafío Bebras.</p>
+    <ul>
+      <li>El proyecto tiene propósito, audiencia e intención comunicativa</li>
+      <li>Se trabaja en etapas: diseño → construcción → revisión → presentación</li>
+      <li>El trabajo final integrador es el proyecto mayor del semestre</li>
+    </ul>
+    <span class="tag t2">Unidades 3 y 4</span>
+    <div class="presencial">🏫 En clase: las etapas de diseño y revisión se hacen en el aula con acompañamiento docente</div>
+  </div>
+
+  <div class="met-card c3">
+    <h3>👥 Trabajo colaborativo</h3>
+    <p>Se aprende con otros y de otros. Las actividades grupales no son solo división de tareas sino construcción compartida de conocimiento.</p>
+    <ul>
+      <li>Grupos heterogéneos con roles rotativos</li>
+      <li>Puesta en común y debate de conclusiones</li>
+      <li>El foro de Schoology extiende la colaboración fuera del aula</li>
+    </ul>
+    <span class="tag t3">Todas las unidades</span>
+    <div class="presencial">🏫 En clase: trabajo en grupos presenciales con plenaria de cierre en cada encuentro</div>
+  </div>
+
+  <div class="met-card c4">
+    <h3>💻 Programación en parejas</h3>
+    <p>Metodología de desarrollo de software adaptada al aula: una persona programa mientras la otra observa, sugiere y detecta errores. Se alternan los roles.</p>
+    <ul>
+      <li>Reduce la ansiedad frente a la pantalla en blanco</li>
+      <li>Desarrolla comunicación técnica y argumentación</li>
+      <li>El error se convierte en objeto de aprendizaje compartido</li>
+    </ul>
+    <span class="tag t4">Unidad 3 — Scratch</span>
+    <div class="presencial">🏫 En clase: las parejas se forman en el aula, con acceso a los equipos del laboratorio o XO</div>
+  </div>
+
+  <div class="met-card c5">
+    <h3>🔌 Actividades conectadas y desenchufadas</h3>
+    <p>El PC no requiere tecnología para trabajarse. Las actividades desenchufadas permiten enfocarse en el pensamiento sin distracciones técnicas.</p>
+    <ul>
+      <li><strong>Conectadas:</strong> Scratch, plataforma Bebras, foros, recursos digitales</li>
+      <li><strong>Desenchufadas:</strong> juegos de cartas, algoritmos con objetos físicos, representaciones corporales de bucles</li>
+      <li>Ambas modalidades son igualmente válidas y complementarias</li>
+    </ul>
+    <span class="tag t5">Unidades 1, 2 y 3</span>
+    <div class="presencial">🏫 En clase: las actividades desenchufadas se hacen presencialmente; las conectadas pueden continuarse en casa</div>
+  </div>
+
+  <div class="met-card c6">
+    <h3>📋 Análisis de casos</h3>
+    <p>Se estudian situaciones reales o construidas que permiten aplicar los conceptos del PC a contextos concretos, especialmente en ciudadanía digital e IA.</p>
+    <ul>
+      <li>Casos de sesgos algorítmicos con consecuencias reales</li>
+      <li>Ejemplos de uso de Scratch en aulas uruguayas</li>
+      <li>Situaciones de brechas digitales en contexto latinoamericano</li>
+    </ul>
+    <span class="tag t6">Unidades 1 y 4</span>
+    <div class="presencial">🏫 En clase: el análisis se debate en pequeños grupos y se cierra con plenaria docente</div>
+  </div>
+
+  <div class="met-card c7">
+    <h3>📚 Lectura académica</h3>
+    <p>El curso se sostiene en textos de referencia que los estudiantes leen, analizan y discuten. Leer académicamente es una competencia que se enseña, no se asume.</p>
+    <ul>
+      <li>Wing (2006), Bers (2017), Furman (2021), Scratch al Sur (2019)</li>
+      <li>Se usan guías de lectura para orientar el análisis</li>
+      <li>Las lecturas articulan con las actividades prácticas de cada unidad</li>
+    </ul>
+    <span class="tag t7">Unidades 1, 2 y 3</span>
+    <div class="presencial">🏫 En clase: los textos se leen previamente; el tiempo presencial se usa para discutir y conectar con la práctica</div>
+  </div>
+
+  <div class="met-card c8">
+    <h3>📓 Portafolio reflexivo</h3>
+    <p>Instrumento continuo de documentación y reflexión sobre el propio aprendizaje. No es solo un repositorio de trabajos sino un espacio de metacognición.</p>
+    <ul>
+      <li>Entradas al final de cada unidad con preguntas orientadoras</li>
+      <li>Registro de dudas, aprendizajes y conexiones con la práctica docente</li>
+      <li>Instrumento de evaluación formativa a lo largo de todo el semestre</li>
+    </ul>
+    <span class="tag t8">Todo el semestre</span>
+    <div class="presencial">🏫 En clase: se destina tiempo al inicio o cierre de algunos encuentros para completar entradas del portafolio</div>
+  </div>
+
+</div>
+
+</body>
+</html>
